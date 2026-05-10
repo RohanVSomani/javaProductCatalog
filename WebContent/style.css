@@ -1,0 +1,119 @@
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #f4f4f4;
+
+    font-family: Arial;
+}
+
+.container {
+
+    width: 90%;
+
+    margin: auto;
+
+    margin-top: 40px;
+}
+
+h1 {
+
+    color: #222;
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+}
+
+th {
+
+    background: #222;
+
+    color: white;
+}
+
+th, td {
+
+    padding: 15px;
+
+    border: 1px solid #ddd;
+
+    text-align: center;
+}
+
+button {
+
+    padding: 8px 14px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #0078d7;
+
+    color: white;
+
+    cursor: pointer;
+
+    margin: 3px;
+}
+
+button:hover {
+
+    opacity: 0.9;
+}
+
+.delete-btn {
+
+    background: #d9534f;
+}
+
+.form-container {
+
+    width: 400px;
+
+    margin: auto;
+
+    margin-top: 80px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+}
+
+input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+}
+
+.top-buttons {
+
+    margin-bottom: 20px;
+}
+
+.filter-buttons {
+
+    margin-bottom: 20px;
+}
+
+.filter-buttons button {
+
+    background: #222;
+}
